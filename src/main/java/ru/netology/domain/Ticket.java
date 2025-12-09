@@ -6,17 +6,22 @@ public class Ticket implements Comparable<Ticket> {
     private double price;
     private String arrivalIATA;
     private String departureIATA;
-    int flyTime;
+    private int flyTime;
 
-    public Ticket(int id, double price, String departureIATA, String arrivalIATA) {
+    public Ticket(int id, double price, String departureIATA, String arrivalIATA, int flyTime) {
         this.id = id;
         this.price = price;
         this.departureIATA = departureIATA;
         this.arrivalIATA = arrivalIATA;
+        this.flyTime = flyTime;
     }
 
     public int getId() {
         return id;
+    }
+
+    public double getPrice() {
+        return price;
     }
 
     public String getDepartureIATA() {
@@ -25,6 +30,10 @@ public class Ticket implements Comparable<Ticket> {
 
     public String getArrivalIATA() {
         return arrivalIATA;
+    }
+
+    public int getFlyTime() {
+        return flyTime;
     }
 
     @Override
