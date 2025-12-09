@@ -20,10 +20,10 @@ public class TicketRepositoryTest {
         repository = new TicketRepository();
         manager = new TicketManager(repository);
         
-        ticket1 = new Ticket(1, 1000.0, "SKO", "VKO");
-        ticket2 = new Ticket(2, 2000.0, "SKO", "VKO");
-        ticket3 = new Ticket(3, 500.0, "SKO", "VKO");
-        ticket4 = new Ticket(4, 500.0, "VKO", "SKO");
+        ticket1 = new Ticket(1, 1000.0, "SKO", "VKO", 60);
+        ticket2 = new Ticket(2, 2000.0, "SKO", "VKO", 90);
+        ticket3 = new Ticket(3, 500.0, "SKO", "VKO", 120);
+        ticket4 = new Ticket(4, 500.0, "VKO", "SKO", 80);
         
     }
     
